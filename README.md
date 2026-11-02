@@ -7,8 +7,8 @@ A text-based RPG using LLM as the narrator (only supports Ollama currently) buil
 - **Configurable LLM Backend**: Plug in your preferred LLM model via configuration.
 
 ## Installation
-1. Install Ollama
-2. Install Qwen3.5-9B (recommended)
+1. Install **Ollama**
+2. Install **Qwen3.5-9B** (recommended)
 3. If you prefer to use other models, remember to change `LLM_MODEL` in `config.py`
 2. Clone the project, then
 
