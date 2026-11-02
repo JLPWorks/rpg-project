@@ -1,0 +1,7 @@
+id,name,type
+test_item_a,Bone Fragment,ingredient
+test_item_b,Iron Ring,equipment
+test_item_c,Rusty Sword,weapon
+test_item_d,Iron Scrap,material
+test_item_e,Stone Brick,material
+gold,Gold,misc

@@ -1,0 +1,11 @@
+{
+	"quest_common_01":
+	{
+		"prerequisite": "",
+		"quest_giver": "chara_001",
+		"type": "fetch_quest",
+		"targets": [{"id": "test_item_a", "quantity": 10}],
+		"rewards": [{"id": "gold", "quantity": 100}],
+		"repeatable": false
+	}
+}

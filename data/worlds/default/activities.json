@@ -1,0 +1,45 @@
+{
+	"buy_food":
+	{
+		"name": "Buy food",
+		"type": "trade",
+		"is_crime": false,
+		"description": ""
+	},
+	"buy_drink":
+	{
+		"name": "Buy drink",
+		"type": "trade",
+		"is_crime": false,
+		"description": ""
+	},
+	"observe":
+	{
+		"name": "Observe",
+		"type": "rumor",
+		"is_crime": false,
+		"description": ""
+	},
+	"dig_graves":
+	{
+		"name": "Dig open graves",
+		"type": "harvest",
+		"is_crime": true,
+		"description": "",
+		"items":
+		[
+			{"id": "test_item_a", "quantity": 1, "random": true},
+			{"id": "test_item_b", "quantity": 5, "random": true},
+			{"id": "test_item_c", "quantity": 5, "random": true},
+			{"id": "test_item_d", "quantity": 5, "random": true},
+			{"id": "test_item_e", "quantity": 1, "random": false}
+		]
+	},
+	"smuggle":
+	{
+		"name": "Find smugglers",
+		"type": "trade",
+		"is_crime": true,
+		"description": ""
+	}
+}

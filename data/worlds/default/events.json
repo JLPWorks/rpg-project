@@ -1,0 +1,35 @@
+{
+	"test_event_01":
+	{
+		"title": "Event: First Arrival",
+		"type": "narration_only",
+		"prompt": "first_arrival",
+		"trigger": "first_arrival",
+		"repeatable": true,
+		"weight": 100
+	},
+	"test_event_02":
+	{
+		"title": "Encounter: Discover Item",
+		"type": "find_item",
+		"prompt": "find_item",
+		"trigger": "waiting",
+		"repeatable": true,
+		"weight": 25
+	},
+	"test_event_03":
+	{
+		"title": "Encounter: Lose Item",
+		"type": "lose_item",
+		"prompt": "lose_item",
+		"trigger": "waiting",
+		"repeatable": true,
+		"weight": 25
+	},
+	"fetch_quest":
+	{
+		"title": "Quest: Fetch Items",
+		"type": "fetch_quest",
+		"prompt": "fetch_quest"
+	}
+}

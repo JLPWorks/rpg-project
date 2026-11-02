@@ -1,0 +1,107 @@
+{
+	"chara_001":
+	{
+		"name": "Lucian",
+		"sex": "male",
+		"race": "human",
+		"appearance": "muscular",
+		"traits": "honest",
+		"occupation": "traveller",		
+		"stats":
+		{
+			"str": 0,
+			"dex": 0,
+			"con": 0,
+			"int": 0,
+			"wis": 0,
+			"cha": 0
+		},
+		"world": "default",
+		"location": "oakhaven",
+		"schedule": "traveller_01"
+	},
+	"chara_002":
+	{
+		"name": "Draven",
+		"sex": "male",
+		"race": "human",
+		"appearance": "",
+		"traits": "",
+		"occupation": "traveller",
+		"stats":
+		{
+			"str": 0,
+			"dex": 0,
+			"con": 0,
+			"int": 0,
+			"wis": 0,
+			"cha": 0
+		},
+		"world": "default",
+		"location": "oakhaven",
+		"schedule": "traveller_01"
+	},
+	"chara_003":
+	{
+		"name": "Kryssa",
+		"sex": "female",
+		"race": "elf",
+		"appearance": "short",
+		"traits": "",
+		"occupation": "traveller",		
+		"stats":
+		{
+			"str": 0,
+			"dex": 0,
+			"con": 0,
+			"int": 0,
+			"wis": 0,
+			"cha": 0
+		},
+		"world": "default",
+		"location": "oakhaven",
+		"schedule": "traveller_01"
+	},
+	"guard_01":
+	{
+		"name": "Guard",
+		"sex": "male",
+		"race": "human",
+		"appearance": "",
+		"traits": "",
+		"occupation": "guard",		
+		"stats":
+		{
+			"str": 0,
+			"dex": 0,
+			"con": 0,
+			"int": 0,
+			"wis": 0,
+			"cha": 0
+		},
+		"world": "default",
+		"location": "oakhaven",
+		"schedule": "guard_01"
+	},
+	"guard_02":
+	{
+		"name": "Guard",
+		"sex": "male",
+		"race": "human",
+		"appearance": "",
+		"traits": "",
+		"occupation": "guard",		
+		"stats":
+		{
+			"str": 0,
+			"dex": 0,
+			"con": 0,
+			"int": 0,
+			"wis": 0,
+			"cha": 0
+		},
+		"world": "default",
+		"location": "oakhaven",
+		"schedule": "guard_01"
+	}
+}

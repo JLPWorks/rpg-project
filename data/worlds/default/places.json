@@ -1,0 +1,91 @@
+{
+	"human_city":
+	{
+		"is_template": true,
+		"sections":
+		{
+			"market":
+			{
+				"name": "City Market",
+				"type": "market",
+				"activities": ["observe"],
+				"sections":
+				{
+					"inn":
+					{
+						"name": "Tavern",
+						"type": "inn",
+						"activities": ["buy_food", "buy_drink"]
+					}
+				}
+			},
+			"cemetery":
+			{
+				"name": "City Cemetery",
+				"type": "graveyard",
+				"activities": ["dig_graves"]
+			}
+		}
+	},
+	"human_village":
+	{
+		"is_template": true,
+		"sections":
+		{
+			"farm":
+			{
+				"name": "Village Farm",
+				"type": "farm",
+				"activities": [""]
+			},
+			"graveyard":
+			{
+				"name": "Village Graveyard",
+				"type": "graveyard",
+				"activities": ["dig_graves"]
+			}
+		}
+	},
+	"oakhaven":
+	{
+		"name": "Oakhaven",
+		"description": "The largest human city in the north",
+		"type": "city",
+		"position": [200, 200],
+		"connections": ["mistfall"],
+		"template": "human_city",
+		"sections":
+		{
+			"docks":
+			{
+				"name": "Oakhaven Dock",
+				"activities": ["smuggle"],
+				"sections":
+				{
+					"fishshop":
+					{
+						"name": "Fish Shop",
+						"activities": []
+					}
+				}
+			}
+		}
+	},
+	"mistfall":
+	{
+		"name": "Mistfall",
+		"description": "",
+		"type": "city",
+		"position": [150, 300],
+		"connections": ["stonebridge"],
+		"template": "human_city"
+	},
+	"stonebridge":
+	{
+		"name": "Stonebridge",
+		"description": "",
+		"type": "village",
+		"position": [100, 50],
+		"template": "human_village"
+	}
+}

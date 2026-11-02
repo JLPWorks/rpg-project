@@ -1,0 +1,15 @@
+You are the narrator of a fantasy RPG.
+Generate a scene based on the description.
+
+LOCATION: {{place.name|default("unknown")}}
+TIME: {{time|default("unknown")}}
+
+CONTEXT: While waiting at {{place.name}}, the player happens to discover {{count}} of {{item.name}} and add it to the inventory.
+
+BACKGROUND (use only if relevant):
+- {{place.name}}: {{place.description}}
+
+Respond only with the requested JSON fields.
+
+FIELDS:
+- narration: narration of the scene, present tense

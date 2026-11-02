@@ -1,0 +1,38 @@
+{
+	"traveller_01":
+	{
+		"360":
+		{
+			"location": "market",
+			"action": "wandering"
+		},
+		"720":
+		{
+			"location": "inn",
+			"action": "resting"
+		},
+		"840":
+		{
+			"location": "cemetery",
+			"action": "wandering"
+		},
+		"840":
+		{
+			"location": "docks",
+			"action": "trading"
+		},
+		"1200":
+		{
+			"location": "",
+			"action": ""
+		}
+	},
+	"guard_01":
+	{
+		"0":
+		{
+			"location": "gate",
+			"action": "guarding"
+		}
+	}
+}

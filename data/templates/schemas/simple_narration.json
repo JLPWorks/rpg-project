@@ -1,0 +1,11 @@
+{
+	"type": "object",
+	"properties":
+	{
+		"narration":
+		{
+			"type": "string"
+		}
+	},
+	"required": ["narration"]
+}

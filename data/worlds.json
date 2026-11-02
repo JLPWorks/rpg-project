@@ -1,0 +1,8 @@
+{
+	"default":
+	{
+		"name": "Default",
+		"description": "",
+		"playable_races": ["human", "elf"]
+	}
+}

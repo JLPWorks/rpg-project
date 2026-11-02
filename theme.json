@@ -1,0 +1,84 @@
+{
+	"button":
+	{
+		"font":
+		{
+			"name": "consolas",
+			"size": "18"
+		}
+	},
+	"label":
+	{
+		"font":
+		{
+			"name": "consolas",
+			"size": "24"
+		},
+		"misc":
+		{
+			"text_horiz_alignment": "left"
+		}
+	},
+	"text_entry_line":
+	{
+		"colours":
+		{
+			"dark_bg": "#141414"
+		},
+		"font":
+		{
+			"name": "consolas",
+			"size": "22"
+		}
+	},
+	"drop_down_menu.button":
+	{
+		"colours":
+		{
+			"normal_bg": "#141414",
+			"hovered_bg": "#1E1E1E"
+		},
+		"font":
+		{
+			"name": "consolas",
+			"size": "20"
+		}
+	},
+	"drop_down_menu.#drop_down_options_list.@selection_list_item":
+	{
+		"colours":
+		{
+			"normal_bg": "#141414",
+			"hovered_bg": "#1E1E1E"
+		},
+		"font":
+		{
+			"name": "consolas",
+			"size": "18"
+		}
+	},
+	"@transparent_panel":
+    {
+        "colours":
+        {
+            "dark_bg": "#00000000",
+			"normal_border": "#00000000"
+        }
+    },
+	"@stat_box":
+	{
+		"colours":
+        {
+            "dark_bg": "#141414"
+        },
+		"font":
+		{
+			"name": "consolas",
+			"size": "24"
+		},
+		"misc":
+		{
+			"text_vert_alignment": "center"
+		}
+	}
+}
