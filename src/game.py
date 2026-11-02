@@ -503,6 +503,21 @@ class GameplayState(OverlayState):
     def get_place(self, id):
         return self.persistence.places.get(id)
         
+    def get_npc(self, id):
+        return self.persistence.characters.get(id)
+        
+    def get_local_quests(self):
+        quests = []
+        for quest in self.persistence.quests.values():
+            if quest.started or quest.finished:
+                continue
+            giver = self.get_npc(quest.quest_giver)
+            if not giver:
+                continue
+            if giver.origin_location == self.player.current_location:
+                quests.append(quest)
+        return quests
+        
 class Persistence:
     def __init__(self):
         self.world_id = None

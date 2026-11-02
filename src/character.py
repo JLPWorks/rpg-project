@@ -1,5 +1,6 @@
 from dataclasses import dataclass, field
 from typing import Optional
+import random
 from src.data import Place
 
 BASIC_STATS = {
@@ -120,7 +121,14 @@ class Interaction:
         pass
 
     def talk(self):
+        self.state.update_text(f"{self._target.name}: Hello, {self._player.name}. ")
+        
         if self._target.occupation == "guard":
-            self.state.update_text(f"{self._target.name}: Hello traveller. I heard Lucian has a simple quest for ya. You can find him in the market after sunrise.<br>")
-        else:
-            self.state.update_text(f"{self._target.name}: Hello.<br>")
+            quests = self.state.get_local_quests()
+            if quests:
+                giver = self.state.get_npc(random.choice(quests).quest_giver)               
+                self.state.update_text(f"I heard someone named {giver.name} needs ya help. ")
+                if giver.current_location:
+                    self.state.update_text(f"Should be in {giver.current_location.name} currently.")
+        
+        self.state.update_text(f"<br>")
