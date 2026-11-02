@@ -1,4 +1,4 @@
-## WIP
+# WIP
 A text-based RPG using LLM as the narrator (only supports Ollama currently) built with Pygame and Pygame GUI.
 
 ## Features
